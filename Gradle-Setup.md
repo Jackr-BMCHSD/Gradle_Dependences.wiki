@@ -12,7 +12,8 @@ Dependences:
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
 }`
 
-SDK Build: 
+SDK Build:
+
 `android {
     compileSdkVersion 30
     buildToolsVersion "30.0.0"
